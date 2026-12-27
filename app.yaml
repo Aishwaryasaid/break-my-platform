@@ -34,11 +34,6 @@ spec:
           command: ["sh", "-c", "sleep 10; exec nginx -g 'daemon off;'"]
           ports:
             - containerPort: 80
-          readinessProbe:          # fix 3: no traffic until the app can really answer
-            httpGet:
-              path: /
-              port: 80
-            periodSeconds: 2
           lifecycle:
             preStop:               # keep serving for 5 seconds while traffic moves away
               sleep:
