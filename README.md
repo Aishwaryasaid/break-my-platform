@@ -2,6 +2,9 @@
 
 ![drill](https://github.com/Aishwaryasaid/break-my-platform/actions/workflows/drill.yml/badge.svg)
 
+
+<img width="1063" height="274" alt="Screenshot 2026-12-27 at 6 19 21 PM" src="https://github.com/user-attachments/assets/f259dabb-7ae2-4d81-979d-85238b771d09" />
+
 I break an app on purpose, count how many users would notice, and give it a grade from A to F.
 If the grade is too low, the pull request fails.
 
