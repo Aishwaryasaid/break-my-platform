@@ -1,5 +1,7 @@
 # Break My Platform
 
+![drill](https://github.com/Aishwaryasaid/break-my-platform/actions/workflows/drill.yml/badge.svg)
+
 I break an app on purpose, count how many users would notice, and give it a grade from A to F.
 If the grade is too low, the pull request fails.
 
@@ -71,12 +73,6 @@ that isn't a kind cluster.
 
 Every pull request creates a fresh cluster, deploys `app.yaml` and runs the drills.
 Set the `drill` check as required in the branch rules, and a change that hurts users can't be merged.
-
-# Break My Platform
-
-![drill](https://github.com/Aishwaryasaid/break-my-platform/actions/workflows/drill.yml/badge.svg)
-
-I break an app on purpose, count how many users would notice, and give it a grade from A to F.
 
 ## Limits
 
