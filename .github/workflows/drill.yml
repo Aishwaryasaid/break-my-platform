@@ -1,0 +1,27 @@
+name: drill
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  drill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Create a cluster
+        run: kind create cluster --name break-lab --config cluster.yaml --wait 120s
+
+      - name: Deploy the app
+        run: |
+          kubectl create namespace demo
+          kubectl apply -f app.yaml
+
+      - name: Break it and grade it
+        run: python3 -u drill.py
